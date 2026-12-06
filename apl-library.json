@@ -1,0 +1,20 @@
+{
+  "name": "quebra_frases",
+  "package": "quebra-frases",
+  "version": "1.0.0",
+  "title": "مكتبة quebra_frases — مكتبة quebra_frases للغة APL للغة APL",
+  "description": "مكتبة quebra_frases للغة APL. كلمات عربية للغة APL تلف حزمة quebra_frases.",
+  "entry": "quebra_frases_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "quebra-frases"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "quebra_frases"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-quebra_frases"
+}

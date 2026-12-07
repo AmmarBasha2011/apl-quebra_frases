@@ -2,7 +2,7 @@
   "name": "quebra_frases",
   "package": "quebra-frases",
   "version": "1.0.0",
-  "title": "مكتبة quebra_frases — مكتبة quebra_frases للغة APL للغة APL",
+  "title": "مكتبة quebra_frases للغة APL",
   "description": "مكتبة quebra_frases للغة APL. كلمات عربية للغة APL تلف حزمة quebra_frases.",
   "entry": "quebra_frases_funcs.py",
   "license": "PSF-2.0",

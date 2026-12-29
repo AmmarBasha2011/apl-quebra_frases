@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة quebra_frases للغة APL
 
 مكتبة quebra_frases للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `quebra_frases`.
